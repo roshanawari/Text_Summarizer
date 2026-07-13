@@ -1,0 +1,88 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================
+# Virtual Environment
+# ==========================
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Trained Models (Ignore)
+# ==========================
+saved_summary_model/
+
+# Ignore model weights anywhere
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# ==========================
+# Hugging Face Cache
+# ==========================
+.cache/
+huggingface/
+.huggingface/
+
+# ==========================
+# Dataset (Optional)
+# Uncomment if you don't want to upload datasets
+# ==========================
+# data/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Build Files
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Testing
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Misc
+# ==========================
+*.tmp
+*.temp
